@@ -31,7 +31,7 @@
     Hoeveel energiedrankjes? 0
     Hoeveel glazen cola? 0
     Je krijgt 450 mg cafeïne binnen.
-        """
+    """
     
     colcaf = cola * 40
     kofcaf = koffie * 90
