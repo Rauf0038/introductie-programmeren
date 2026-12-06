@@ -7,7 +7,7 @@ def calculate_cafeine(coffee: int, tea: int, energy: int, cola: int) -> int:
     colcaf = cola * 40
     kofcaf = koffie * 90
     thecaf = thee * 45
-    energiecaf = energy
+    energiecaf = energy * 80
 
 if __name__ == '__main__':
     thee = int(input('hoeveel glazen thee drink je per dag?'))
