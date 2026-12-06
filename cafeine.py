@@ -45,6 +45,6 @@ if __name__ == '__main__':
     koffie = int(input('hoeveel koppen koffie drink je per dag?'))
     energiedrankjes = int(input('hoeveel blikjes energy drink je per dag?'))
     cola = int(input('hoeveel glazen cola drink je per dag?'))
-        totaal = energiecaf + colcaf + thecaf + kofcaf
+    totaal = energiecaf + colcaf + thecaf + kofcaf
 
     print(calculate_cafeine(totaal))
