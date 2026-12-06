@@ -43,7 +43,7 @@ if __name__ == '__main__':
     cola = int(input('hoeveel glazen cola drink je per dag?'))
     colcaf = cola * 40
     kofcaf = coffee * 90
-    thecaf = thee * 45
+    thecaf = tea * 45
     energiecaf = energy * 80
     totaal = energiecaf + colcaf + thecaf + kofcaf
 
