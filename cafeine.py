@@ -4,7 +4,8 @@ def calculate_cafeine(coffee: int, tea: int, energy: int, cola: int) -> int:
       drankjes van het type koffie, thee, energie, en cola.
     """
     
-    colcaf = cola
+    colcaf = cola * 40
+    kofcaf = 
 
 if __name__ == '__main__':
     water = int(input('hoeveel glazen water drink je per dag?'))
