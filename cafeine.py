@@ -44,7 +44,7 @@ if __name__ == '__main__':
     colcaf = cola * 40
     kofcaf = koffie * 90
     thecaf = thee * 45
-    energiecaf = energy * 80
+    energiecaf = energiedrankjes * 80
     totaal = energiecaf + colcaf + thecaf + kofcaf
 
     print(calculate_cafeine(totaal))
