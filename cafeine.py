@@ -8,4 +8,5 @@ if __name__ == '__main__':
     water = int(input('hoeveel glazen water drink je per dag?'))
     koffie = int(input('hoeveel koppen koffie drink je per dag?'))
     energy = int(input('hoeveel blikjes energy drink je per dag?'))
-    
+    water = int(input('hoeveel glazen water drink je per dag?'))
+
