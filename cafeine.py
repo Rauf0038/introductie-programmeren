@@ -1,7 +1,35 @@
 def calculate_cafeine(coffee: int, tea: int, energy: int, cola: int) -> int:
     """
-    Berekent de hoeveelheid cafeïne in mg op basis van het aantal
-    koppen koffie, thee, energiedrankjes en glazen cola.
+    Berekent de hoeveelheid cafeïne in mg op basis van de hoeveelheid
+    gedronken drankjes van het type koffie, thee, energie en cola.
+
+    $ python3 cafeine.py
+    Hoeveel koppen koffie? 2
+    Hoeveel koppen thee? 1
+    Hoeveel energiedrankjes? 0
+    Hoeveel glazen cola? 0
+    Je krijgt 225 mg cafeïne binnen.
+
+    $ python3 cafeine.py
+    Hoeveel koppen koffie? 2
+    Hoeveel koppen thee? 0
+    Hoeveel energiedrankjes? 2
+    Hoeveel glazen cola? 0
+    Je krijgt 340 mg cafeïne binnen.
+
+    $ python3 cafeine.py
+    Hoeveel koppen koffie? 0
+    Hoeveel koppen thee? 0
+    Hoeveel energiedrankjes? 0
+    Hoeveel glazen cola? 1
+    Je krijgt 40 mg cafeïne binnen.
+
+    $ python3 cafeine.py
+    Hoeveel koppen koffie? 5
+    Hoeveel koppen thee? 0
+    Hoeveel energiedrankjes? 0
+    Hoeveel glazen cola? 0
+    Je krijgt 450 mg cafeïne binnen.
 
     >>> calculate_cafeine(2, 1, 0, 0)
     225
@@ -20,4 +48,5 @@ if __name__ == '__main__':
     tea = int(input('Hoeveel koppen thee? '))
     energy = int(input('Hoeveel energiedrankjes? '))
     cola = int(input('Hoeveel glazen cola? '))
-    print('Je krijgt', calculate_cafeine(coffee, tea, energy, cola), 'mg cafeïne binnen.')
+    totaal = calculate_cafeine(coffee, tea, energy, cola)
+    print('Je krijgt', totaal, 'mg cafeïne binnen.')
