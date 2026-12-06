@@ -9,34 +9,31 @@ def calculate_cafeine(coffee: int, tea: int, energy: int, cola: int) -> int:
     Hoeveel koppen thee? 1
     Hoeveel energiedrankjes? 0
     Hoeveel glazen cola? 0
-    Je krijgt 225 mg cafeïne binnen.
+    Je krijgt 225 mg cafeÃ¯ne binnen.
     
     $ python3 cafeine.py
     Hoeveel koppen koffie? 2
     Hoeveel koppen thee? 0
     Hoeveel energiedrankjes? 2
     Hoeveel glazen cola? 0
-    Je krijgt 340 mg cafeïne binnen.
+    Je krijgt 340 mg cafeÃ¯ne binnen.
     
     $ python3 cafeine.py
     Hoeveel koppen koffie? 0
     Hoeveel koppen thee? 0
     Hoeveel energiedrankjes? 0
     Hoeveel glazen cola? 1
-    Je krijgt 40 mg cafeïne binnen.
+    Je krijgt 40 mg cafeÃ¯ne binnen.
     
     $ python3 cafeine.py
     Hoeveel koppen koffie? 5
     Hoeveel koppen thee? 0
     Hoeveel energiedrankjes? 0
     Hoeveel glazen cola? 0
-    Je krijgt 450 mg cafeïne binnen.
+    Je krijgt 450 mg cafeÃ¯ne binnen.
     """
     
-    colcaf = cola * 40
-    kofcaf = koffie * 90
-    thecaf = thee * 45
-    energiecaf = energy * 80
+
 
     
 if __name__ == '__main__':
