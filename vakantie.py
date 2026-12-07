@@ -4,6 +4,7 @@ def travel_costs(km: int) -> float:
     naar de accomodatie (tel `km` twee keer voor heen en terug).
     """
 
+
 def overnight_costs(nights: int) -> float:
     """
     Bepaalt de overnachtingskosten op basis van het aantal nachten
