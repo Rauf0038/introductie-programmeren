@@ -11,7 +11,6 @@ def count_coins(cents: int) -> int:
         
 
 if __name__ == '__main__':
-    if __name__ == '__main__':
     bedrag = -1.0
     while bedrag <= 0:
         bedrag = float(input('Hoeveel wisselgeld ben je verschuldigd? '))
