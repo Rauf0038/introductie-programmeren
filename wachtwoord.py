@@ -27,7 +27,7 @@ def check_password(password: str) -> bool:
         if char in passwoord is.upper():
             if char in password is.lower():
                 if int in passwoord:
-                    
+                    print('je wachtwoord is valide')
             
 
 if __name__ == '__main__':
