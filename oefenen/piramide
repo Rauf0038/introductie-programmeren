@@ -1,0 +1,1 @@
+hoogte = int(input('hoe hoog wil je dat de piramide is?'))
