@@ -1,14 +1,23 @@
-ph = float(input("Geef een pH-waarde: "))
-if ph < 7.0:
-    print("Het is een zuur")
-else:
-    print("Het is een base")
-    
-def is_acidic(...) -> bool:
-    <functie met docstring, voorbeelden en implementatie>
+def is_acidic(ph: float) -> bool:
+    """
+    Geeft True als de pH-waarde zuur is (lager dan 7.0), anders False.
+
+    >>> is_acidic(3.0)
+    True
+    >>> is_acidic(7.0)
+    False
+    >>> is_acidic(9.5)
+    False
+    """
+    if ph < 7.0:
+        return True
+    else:
+        return False
+
 
 if __name__ == '__main__':
-    ph = int(input('Geef een pH-waarde: '))
-    
-    
-    <hoofdprogramma doet alleen input en print, en roept is_acidic aan>
+    ph = float(input("Geef een pH-waarde: "))
+    if is_acidic(ph):
+        print("Het is een zuur")
+    else:
+        print("Het is een base")
