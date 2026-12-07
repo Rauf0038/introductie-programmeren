@@ -48,7 +48,7 @@ def check_password(password: str) -> bool:
 
 
 if __name__ == '__main__':
-    print(check_password("Welkom123"))   # True
+    print(check_password("Welkom123"))    # True
     print(check_password("kort1A"))      # False (te kort)
     print(check_password("allemaalklein1"))  # False (geen hoofdletter)
     print(check_password("GeenCijfers"))  # False (geen cijfer)
