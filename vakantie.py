@@ -24,4 +24,4 @@ def total_costs(km: int, nights: int) -> int:
 if __name__ == '__main__':
     km = int(input('hoe ver is de heenreis: '))
     nights = int(input('hoeveel nachten verblijf je: '))
-    print(total_costs)
+    print(total_costs())
