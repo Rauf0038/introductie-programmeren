@@ -25,7 +25,7 @@ def check_password(password: str) -> bool:
     
     if len(password) >= 8:
         if char in passwoord is.upper():
-            
+            if char in password islower()
 
 if __name__ == '__main__':
     <Hoofdprogramma mag maar één functie aanroepen>
