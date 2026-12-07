@@ -8,4 +8,4 @@ def calculate_years(start_size: int, end_size: int) -> int:
 if __name__ == '__main__':
     start_size = int(input('Wat is de startgrootte: '))
     end_size = int(input('Wat is de eindgrootte: '))
-    print()
+    print(calculate_years.ceil())
