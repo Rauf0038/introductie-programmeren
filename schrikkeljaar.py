@@ -12,6 +12,7 @@ def count_coins(cents: int) -> int:
     >>> count_coins(0)
     0
     """
+    
     coins = 0
 
     while cents >= 25:
