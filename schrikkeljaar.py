@@ -4,7 +4,7 @@ def count_coins(cents: int) -> int:
     waarmee het bedrag `cents` kan worden teruggegeven.
     """
     while cents - 25 >= 0:
-        
+        print(cents)
         
 
 if __name__ == '__main__':
