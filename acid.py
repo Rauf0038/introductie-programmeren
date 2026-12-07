@@ -8,5 +8,5 @@ def is_acidic(...) -> bool:
     <functie met docstring, voorbeelden en implementatie>
 
 if __name__ == '__main__':
-    ph = int(input())
+    ph = int(input('Wat is '))
     <hoofdprogramma doet alleen input en print, en roept is_acidic aan>
