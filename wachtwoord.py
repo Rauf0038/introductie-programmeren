@@ -21,7 +21,7 @@ def check_password(password: str) -> bool:
     Controleer of aan alledrie de eisen is voldaan.
     """
     
-    if 
+    
     
     if len(password) >= 8:
         if char in passwoord is.upper():
