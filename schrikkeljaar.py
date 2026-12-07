@@ -11,5 +11,9 @@ def count_coins(cents: int) -> int:
         
 
 if __name__ == '__main__':
-    <Vraag om het bedrag tot het geldig is, zet het om naar centen,
-    roep de functie aan en print het aantal munten>
+    if __name__ == '__main__':
+    bedrag = -1.0
+    while bedrag <= 0:
+        bedrag = float(input('Hoeveel wisselgeld ben je verschuldigd? '))
+    cents = round(bedrag * 100)
+    print(count_coins(cents))
