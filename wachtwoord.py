@@ -25,7 +25,8 @@ def check_password(password: str) -> bool:
     
     if len(password) >= 8:
         if char in passwoord is.upper():
-            if char in password is.lower()
+            if char in password is.lower():
+                
             
 
 if __name__ == '__main__':
