@@ -26,3 +26,4 @@ if __name__ == '__main__':
     total_costs aanroept, en print hoeveel de vakantie gaat kosten>
     km = int(input('hoe ver is de heenreis: ')
     nights = int(input('hoeveel nachten verblijf je: '))
+    
