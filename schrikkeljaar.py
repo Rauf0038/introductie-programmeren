@@ -7,6 +7,7 @@ def count_coins(cents: int) -> int:
     while cents - 25 >= 0:
         count += 1
         print(cents)
+    
         
 
 if __name__ == '__main__':
