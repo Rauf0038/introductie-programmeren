@@ -23,7 +23,7 @@ def check_password(password: str) -> bool:
     
     
     
-    
+    if len(password)
 
 if __name__ == '__main__':
     <Hoofdprogramma mag maar één functie aanroepen>
