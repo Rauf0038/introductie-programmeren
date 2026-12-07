@@ -10,7 +10,7 @@ def overnight_costs(nights: int) -> float:
     Bepaalt de overnachtingskosten op basis van het aantal nachten
     dat je op vakantie gaat.
     """
-    overnight_costs =
+    overnight_costs = nights * 60
 
 def total_costs(km: int, nights: int) -> int:
     """
