@@ -12,7 +12,7 @@ def meal(time: str) -> str | None:
     if 12*60 <= tijd <= 13*60:
         print('Het is tijd voor lunch')
         
-    if 7*60 <= tijd <= 8*60:
+    if 18*60 <= tijd <= 8*60:
         print('Het is tijd voor ontbijt')
     
     
