@@ -9,7 +9,7 @@ def meal(time: str) -> str | None:
     if 7*60 <= tijd <= 8*60:
         print('Het is tijd voor ontbijt')
     
-    if 7*60 <= tijd <= 8*60:
+    if 12*60 <= tijd <= 8*60:
         print('Het is tijd voor ontbijt')
     
 if __name__ == '__main__':
