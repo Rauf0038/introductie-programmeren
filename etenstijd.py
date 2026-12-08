@@ -13,7 +13,9 @@ def meal(time: str) -> str | None:
         print('Het is tijd voor lunch')
         
     if 18*60 <= tijd <= 19*60:
-        print('Het is tijd voor ontbijt')
+        print('Het is tijd voor het diner')
+        
+    
     
     
 if __name__ == '__main__':
