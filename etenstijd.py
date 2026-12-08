@@ -7,7 +7,8 @@ def meal(time: str) -> str | None:
     uren , minuten = time.split(':')
     tijd = uren * 60 + minuten
     if 7*60 <= tijd <= 8*60:
-        print('Het is ontbijt')
+        print('Het is tijd voor ontbijt')
+    
     
 if __name__ == '__main__':
     <Vraag hier de gebruiker om invoer, roep je functie aan en print het antwoord>
