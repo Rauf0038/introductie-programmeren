@@ -1,1 +1,1 @@
-print(type (8:15)
+print(type (8:15))
