@@ -16,7 +16,7 @@ def count_coins(cents: int) -> int:
         count += 1
         cents = cents - 5
     
-    if cents >= 1:
+    while cents >= 1:
         count +=1
         cents = cents - 1
         
