@@ -23,12 +23,7 @@ def count_coins(cents: int) -> int:
     return count
     return cents
 
-if __name__ == '__main__':
-    
-    count = count_coins(cents)
-    print(count)
-    cents = int(input('Hoeveel cent heeft u?'))
-    
+
 if __name__ == '__main__':
     cents = int(input('Hoeveel cent heeft u?'))
     count = count_coins(cents)
