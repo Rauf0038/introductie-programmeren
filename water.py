@@ -27,5 +27,5 @@ if __name__ == '__main__':
     
     count = count_coins(cents)
     print(count)
-    cents = input('Hoeveel cent heeft u?')
+    cents = int(input('Hoeveel cent heeft u?'))
     
