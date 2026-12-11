@@ -27,6 +27,6 @@ if __name__ == '__main__':
     roep de functie aan en print het aantal munten>
     
     
-    
+    print(count)
     cents = input('Hoeveel cent heeft u?')
     
