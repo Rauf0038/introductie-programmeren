@@ -6,6 +6,9 @@ def count_coins(cents: int) -> int:
     
     if cents >= 25:
         cents = cents - 25
+        
+    if cents >= 25:
+        cents = cents - 25
     
     
 
