@@ -16,6 +16,7 @@ def count_coins(cents: int) -> int:
     if cents >= 1:
         cents = cents - 1
     
+    return cents
 
 if __name__ == '__main__':
     <Vraag om het bedrag tot het geldig is, zet het om naar centen,
