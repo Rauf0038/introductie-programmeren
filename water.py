@@ -4,15 +4,15 @@ def count_coins(cents: int) -> int:
     waarmee het bedrag `cents` kan worden teruggegeven.
     """
     count = 0
-    if cents >= 25:
+    while cents >= 25:
         count += 1
         cents = cents - 25
         
-    if cents >= 10:
+    while cents >= 10:
         count += 1
         cents = cents - 10
         
-    if cents >= 5:
+    while cents >= 5:
         count += 1
         cents = cents - 5
     
