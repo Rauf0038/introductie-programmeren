@@ -24,4 +24,4 @@ if __name__ == '__main__':
     
     
     
-    cents = input()
+    cents = input('Hoeveel cent heeft u')
