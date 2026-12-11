@@ -13,6 +13,8 @@ def count_coins(cents: int) -> int:
     if cents >= 5:
         cents = cents - 5
     
+    if cents >= 1:
+        cents = cents - 1
     
 
 if __name__ == '__main__':
