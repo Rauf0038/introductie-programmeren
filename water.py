@@ -29,3 +29,7 @@ if __name__ == '__main__':
     print(count)
     cents = int(input('Hoeveel cent heeft u?'))
     
+if __name__ == '__main__':
+    cents = int(input('Hoeveel cent heeft u?'))
+    count = count_coins(cents)
+    print(count)
