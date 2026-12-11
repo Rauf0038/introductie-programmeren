@@ -13,11 +13,11 @@ def count_coins(cents: int) -> int:
         cents = cents - 10
         
     if cents >= 5:
-                count += 1
-
+        count += 1
         cents = cents - 5
     
     if cents >= 1:
+        count +=1
         cents = cents - 1
     
     return cents
