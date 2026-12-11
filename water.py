@@ -19,7 +19,7 @@ def count_coins(cents: int) -> int:
     if cents >= 1:
         count +=1
         cents = cents - 1
-    
+    return count
     return cents
 
 if __name__ == '__main__':
