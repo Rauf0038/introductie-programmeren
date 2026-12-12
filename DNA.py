@@ -18,7 +18,7 @@ def transcribe_dna_to_rna(dna: str) -> str:
     check aanroepen).
     """
     dna_letters = 'atgcATGC'
-    
+    for letters 
 
 
 
