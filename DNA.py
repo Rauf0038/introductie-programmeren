@@ -6,7 +6,9 @@ def check_input(dna: str) -> bool:
     dna_letters = 'atgcATGC'
     for letters in dna:
         if letters not in dna_letters:
+            return False
             print('This is not a valid dna string')
+    return True
         
     
 
