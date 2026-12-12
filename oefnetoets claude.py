@@ -1,36 +1,16 @@
-# 1
-def split_even(values: list[int]) -> list[list[int]]:
-    even = []
-    oneven = []
-    for getal in values:
-        if getal % 2 == 0:
-            even.append(getal)
-        else:
-            oneven.append(getal)
-    return [even, oneven]
-
-
-# 2
-def rising_positions(values: list[int]) -> list[int]:
-    result = []
-    for i in range(..., len(values)):
-        if values[i] > values[...]:
-            result.append(...)
-    return ...
-
-
-# 3
-def repeat_each(s: str, n: int) -> str:
+def reverse_long_words(sentence: str, n: int) -> str:
     result = ""
-    for char in s:
-        for i in range(char):
-            result = char +  result
+    woord = ""
+    omgekeerd = ""
+    for char in sentence:
+        if char == " " or char == ".":      # woord is af
+            if len(woord) > ...:
+                result += ... + char        # de spatie of punt gaat mee
+            else:
+                result += ... + char
+            woord = ...                     # klaarzetten voor het volgende woord
+            omgekeerd = ...
+        else:                               # gewone letter
+            woord = ... + ...               # letter erachter
+            omgekeerd = ... + ...           # letter ervóór
     return result
-
-
-# 5
-def has_all(word: str, letters: str) -> bool:
-    for letter in letters:
-        if letter not in word:
-            return False
-    return True
