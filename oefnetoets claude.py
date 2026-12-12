@@ -4,7 +4,7 @@ def split_even(values: list[int]) -> list[list[int]]:
     oneven = []
     for getal in values:
         if getal % 2 == 0:
-            even.append(...)        # welke lijst? wat voeg je toe?
+            even.append(char)        # welke lijst? wat voeg je toe?
         else:
             ....append(...)
     return [..., ...]              # je twee lijsten
