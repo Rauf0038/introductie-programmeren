@@ -45,7 +45,8 @@ def select_containing(words: list[str], letters: str)-> list[str]:
     heeft = []
     for word in words:
         if letters in word:
-            heeft.append()
+            heeft.append(word)
+        
         
 
 
