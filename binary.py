@@ -28,5 +28,5 @@ def invert_binary(binary: str) -> str:
     
 
 if __name__ == '__main__':
-    
+    binary = input
     <Hoofdprogramma>
