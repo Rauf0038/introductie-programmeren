@@ -16,3 +16,5 @@ def select_containing(words: list[str], letters: str) -> list[str]:
 
 
 print(select_containing(["kaas", "appel", "vla"], "la"))
+
+python -m doctest -v programma.py
