@@ -8,7 +8,10 @@ def split_even(values: list[int]) -> list[list[int]]:
     >>> split_even([4, 7, 10, 3])
     [[4, 10], [7, 3]]
     """
-    
+    even = []
+    oneven = []
+    for char in values:
+        if 
 
 
 def rising_positions(values: list[int]) -> list[int]:
