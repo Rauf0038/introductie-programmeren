@@ -23,9 +23,9 @@ def rising_positions(values: list[int]) -> list[int]:
 def repeat_each(s: str, n: int) -> str:
     result = ""
     for char in s:
-        for i in range(s):
-            result = char
-    return ...
+        for i in range(char):
+            result = char +  result
+    return result
 
 
 # 5
