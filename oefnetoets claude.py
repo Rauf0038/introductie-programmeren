@@ -5,7 +5,7 @@ def reverse_long_words(sentence: str, n: int) -> str:
     for char in sentence:
         if char == " " or char == ".":      # woord is af
             if len(woord) > n:
-                result += ... + char        # de spatie of punt gaat mee
+                result += result + char        # de spatie of punt gaat mee
             else:
                 result += ... + char
             woord = ...                     # klaarzetten voor het volgende woord
