@@ -52,7 +52,6 @@ if __name__ == '__main__':
     
     
     
-    
 if __name__ == '__main__':
     dna = input('Geef een DNA-string: ')
     if check_input(dna):
