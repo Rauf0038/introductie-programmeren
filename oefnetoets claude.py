@@ -19,3 +19,25 @@ if __name__ == "__main__":
     zin = input("Typ een zin die eindigt met een punt: ")
     n = int(input("Vanaf meer dan hoeveel letters omdraaien? "))
     print(reverse_long_words(zin, n))
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+select_containing(words: list[str], letters: str)-> list[str]
