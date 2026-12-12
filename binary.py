@@ -32,4 +32,6 @@ if __name__ == '__main__':
     if check_binary(binary):
         reverse = invert_binary(binary)
         print(reverse)
+    else:
+        print('dit is geen valide binary code')
     <Hoofdprogramma>
