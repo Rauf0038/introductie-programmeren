@@ -6,7 +6,7 @@ def check_input(dna: str) -> bool:
     dna_letters = 'atgc'
     for letters in dna:
         if letters is not in dna_letters:
-            print('')
+            print('This is not a valid dna string')
 
 def transcribe_dna_to_rna(dna: str) -> str:
     """
