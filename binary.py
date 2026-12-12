@@ -23,6 +23,7 @@ def invert_binary(binary: str) -> str:
             reverse += 1
         elif getal == 1:
             reverse == 0
+        
             
     
 
