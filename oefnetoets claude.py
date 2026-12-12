@@ -6,7 +6,7 @@ def split_even(values: list[int]) -> list[list[int]]:
         if getal % 2 == 0:
             even.append(getal)
         else:
-            oneven.append(...)
+            oneven.append(getal)
     return [even, oneven]
 
 
