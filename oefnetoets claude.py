@@ -34,6 +34,7 @@ def repeat_each(s: str, n: int) -> str:
     >>> repeat_each('abc', 2)
     'aabbcc'
     """
+    for char in s
 
 
 def reverse_word(word: str) -> str:
