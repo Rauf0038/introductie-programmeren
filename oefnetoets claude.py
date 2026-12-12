@@ -42,3 +42,6 @@ def has_all(word: str, letters: str) -> bool:
         if letter not in ...:      # waar zoek je?
             return ...             # er mist er een
     return ...                     # niets miste
+    
+    
+    
