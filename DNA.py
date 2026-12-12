@@ -33,7 +33,7 @@ def transcribe_dna_to_rna(dna: str) -> str:
         'c' = 'g'
         
 
-     rna = ''
+    rna = ''
     for letter in dna.upper():
         if letter == 'A':
             rna += 'U'
