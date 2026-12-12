@@ -30,7 +30,7 @@ def repeat_each(s: str, n: int) -> str:
 
 # 5
 def has_all(word: str, letters: str) -> bool:
-    for letter in ...:
+    for letter in letters:
         if letter not in ...:
             return False
     return True
