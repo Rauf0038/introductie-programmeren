@@ -49,3 +49,14 @@ def transcribe_dna_to_rna(dna: str) -> str:
 if __name__ == '__main__':
     RNA = 
     print(RNA)
+    
+    
+    
+    
+if __name__ == '__main__':
+    dna = input('Geef een DNA-string: ')
+    if check_input(dna):
+        RNA = transcribe_dna_to_rna(dna)
+        print(RNA)
+    else:
+        print('This is not a valid dna string')
