@@ -18,7 +18,9 @@ def invert_binary(binary: str) -> str:
     check aanroepen).
     """
     reverse = []
-    if 
+    for getal in binary:
+        if getal == 0:
+            rna 
     
 
 if __name__ == '__main__':
