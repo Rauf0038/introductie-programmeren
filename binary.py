@@ -30,5 +30,6 @@ def invert_binary(binary: str) -> str:
 if __name__ == '__main__':
     binary = input('geef binary getallen:')
     if check_binary(binary):
-        
+        reverse = invert_binary(binary)
+        print(reverse)
     <Hoofdprogramma>
