@@ -3,7 +3,7 @@ def check_binary(binary: str) -> bool:
     Controleert of de input een correcte binaire string is,
     dus alleen bestaat uit de tekens '0' en '1'.
     """
-    
+    for getal in binary 
 
 
 def invert_binary(binary: str) -> str:
