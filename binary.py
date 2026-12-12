@@ -4,7 +4,11 @@ def check_binary(binary: str) -> bool:
     dus alleen bestaat uit de tekens '0' en '1'.
     """
     for getal in binary:
-        
+        if getal == 0:
+            return True
+        elif getal == 1:
+            return True
+    return False
 
 
 def invert_binary(binary: str) -> str:
