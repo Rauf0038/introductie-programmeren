@@ -15,5 +15,5 @@ def select_containing(words: list[str], letters: str) -> list[str]:
     return result
 
 
-print(select_containing(["kaas", "appel", "vla"], "la"))
+print(select_containing(["kaas", "appel", "vla"], "zsxdcfvg"))
 
