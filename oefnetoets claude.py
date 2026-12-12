@@ -7,7 +7,7 @@ def split_even(values: list[int]) -> list[list[int]]:
             even.append(char)        # welke lijst? wat voeg je toe?
         else:
             oneven.append(char)
-    return [..., ...]              # je twee lijsten
+    return [even,oneven]              # je twee lijsten
 
 
 # 2
