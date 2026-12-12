@@ -41,7 +41,7 @@ def has_all(word: str, letters: str) -> bool:
     for letter in word:             # welke letters controleer je?
         if letter not in letters:      # waar zoek je?
             return False            # er mist er een
-    return ...                     # niets miste
+    return True                     # niets miste
     
     
     
