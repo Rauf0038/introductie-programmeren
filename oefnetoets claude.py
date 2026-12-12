@@ -13,7 +13,7 @@ def split_even(values: list[int]) -> list[list[int]]:
 # 2
 def rising_positions(values: list[int]) -> list[int]:
     result = []
-    for i in range(..., len(values)):   # eerste positie met een linkerbuur
+    for i in range([0], len(values)):   # eerste positie met een linkerbuur
         if values[i] > values[...]:     # positie van de linkerbuur
             result.append(...)          # positie, niet het getal
     return ...
