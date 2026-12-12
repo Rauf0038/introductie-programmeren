@@ -8,7 +8,7 @@ def reverse_long_words(sentence: str, n: int) -> str:
                 result += result + char        # de spatie of punt gaat mee
             else:
                 result += ... + char
-            woord = ...                     # klaarzetten voor het volgende woord
+            woord = ""                   # klaarzetten voor het volgende woord
             omgekeerd = ...
         else:                               # gewone letter
             woord = ... + ...               # letter erachter
