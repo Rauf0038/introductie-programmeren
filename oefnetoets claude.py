@@ -50,7 +50,7 @@ def select_containing(words: list[str], letters: str)-> list[str]:
     return heeft
         
         
-        for word in words:
+for word in words:
     goed = ...            # beginwaarde
     for letter in letters:
         if ...:           # wanneer gaat het mis?
