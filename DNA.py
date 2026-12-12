@@ -18,5 +18,8 @@ def transcribe_dna_to_rna(dna: str) -> str:
     check aanroepen).
     """
 
+
+
+
 if __name__ == '__main__':
     <Hoofdprogramma>
