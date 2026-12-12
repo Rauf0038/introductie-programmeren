@@ -24,7 +24,7 @@ def repeat_each(s: str, n: int) -> str:
     result = ""
     for char in s:
         for i in range(s):
-            result += char
+            result = char
     return ...
 
 
