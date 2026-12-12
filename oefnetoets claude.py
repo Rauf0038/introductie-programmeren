@@ -43,7 +43,6 @@ if __name__ == "__main__":
 def select_containing(words: list[str], letters: str)-> list[str]:
     
     heeft = []
-    for char in letters
     for word in words:
             for char in letters:
         if letters in word:
