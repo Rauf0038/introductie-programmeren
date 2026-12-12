@@ -11,7 +11,7 @@ def split_even(values: list[int]) -> list[list[int]]:
     even = []
     oneven = []
     for char in values:
-        if 
+        if char 
 
 
 def rising_positions(values: list[int]) -> list[int]:
