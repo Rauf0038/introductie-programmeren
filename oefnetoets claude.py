@@ -24,6 +24,7 @@ def rising_positions(values: list[int]) -> list[int]:
     >>> rising_positions([3, 5, 2, 8, 8])
     [1, 3]
     """
+    if 
 
 
 def repeat_each(s: str, n: int) -> str:
