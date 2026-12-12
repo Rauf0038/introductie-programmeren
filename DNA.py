@@ -21,7 +21,8 @@ def transcribe_dna_to_rna(dna: str) -> str:
     for letters in dna:
         'a' = 'u'
         't' = 'a'
-        'g'
+        'g' = 'c'
+        'c' = 'g'
 
 
 
