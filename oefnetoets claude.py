@@ -25,7 +25,7 @@ def repeat_each(s: str, n: int) -> str:
     for char in s:
         for i in range(char):       # hoe vaak herhalen?
             result += char          # wat plak je erachter?
-    return ...
+    return s
 
 
 # 4
