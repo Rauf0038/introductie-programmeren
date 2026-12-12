@@ -9,7 +9,7 @@ def reverse_long_words(sentence: str, n: int) -> str:
             else:
                 result += ... + char
             woord = ""                   # klaarzetten voor het volgende woord
-            omgekeerd = ...
+            omgekeerd = ""
         else:                               # gewone letter
             woord = ... + ...               # letter erachter
             omgekeerd = ... + ...           # letter ervóór
