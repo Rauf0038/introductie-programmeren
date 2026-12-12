@@ -20,6 +20,7 @@ def transcribe_dna_to_rna(dna: str) -> str:
     dna_letters = 'atgcATGC'
     for letters in dna:
         'a' = 'u'
+        't' = 'a'
 
 
 
