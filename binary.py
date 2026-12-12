@@ -18,7 +18,7 @@ def invert_binary(binary: str) -> str:
     check aanroepen).
     """
     reverse = []
-    
+    if 
     
 
 if __name__ == '__main__':
