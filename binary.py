@@ -20,8 +20,9 @@ def invert_binary(binary: str) -> str:
     reverse = []
     for getal in binary:
         if getal == 0:
-            rna += 1
+            reverse += 1
         elif getal == 1:
+            reverse == 0
             
     
 
