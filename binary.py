@@ -7,8 +7,8 @@ def check_binary(binary: str) -> bool:
         if getal == 0:
             return True
         elif getal == 1:
-            return True
-    return False
+            return False
+    return True
 
 
 def invert_binary(binary: str) -> str:
