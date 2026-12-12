@@ -38,7 +38,7 @@ def reverse_word(word: str) -> str:
 
 # 5
 def has_all(word: str, letters: str) -> bool:
-    for letter in ...:             # welke letters controleer je?
+    for letter in word:             # welke letters controleer je?
         if letter not in ...:      # waar zoek je?
             return ...             # er mist er een
     return ...                     # niets miste
