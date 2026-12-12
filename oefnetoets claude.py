@@ -49,6 +49,14 @@ def select_containing(words: list[str], letters: str)-> list[str]:
                     heeft.append(word)
     return heeft
         
+        
+        for word in words:
+    goed = ...            # beginwaarde
+    for letter in letters:
+        if ...:           # wanneer gaat het mis?
+            goed = ...
+    if goed:
+        ...
 
 
 
