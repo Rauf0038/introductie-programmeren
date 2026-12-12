@@ -1,61 +1,44 @@
-import doctest
-
-
+# 1
 def split_even(values: list[int]) -> list[list[int]]:
-    """
-    Verdeel values over twee nieuwe lijsten: eerst even, dan oneven.
-
-    >>> split_even([4, 7, 10, 3])
-    [[4, 10], [7, 3]]
-    """
     even = []
     oneven = []
-    for char in values:
-        if char % 2 == 0:
-            char.append(even)
+    for getal in values:
+        if getal % 2 == 0:
+            ....append(...)        # welke lijst? wat voeg je toe?
         else:
-            char.append(oneven)
+            ....append(...)
+    return [..., ...]              # je twee lijsten
 
 
+# 2
 def rising_positions(values: list[int]) -> list[int]:
-    """
-    Geef de posities van getallen die groter zijn dan hun linkerbuur.
-
-    >>> rising_positions([3, 5, 2, 8, 8])
-    [1, 3]
-    """
-    if 
+    result = []
+    for i in range(..., len(values)):   # eerste positie met een linkerbuur
+        if values[i] > values[...]:     # positie van de linkerbuur
+            result.append(...)          # positie, niet het getal
+    return ...
 
 
+# 3
 def repeat_each(s: str, n: int) -> str:
-    """
-    Herhaal elk teken van s n keer (loop in een loop, geen *).
-
-    >>> repeat_each('abc', 2)
-    'aabbcc'
-    """
-    for char in s
+    result = ""
+    for char in s:
+        for i in range(...):       # hoe vaak herhalen?
+            result += ...          # wat plak je erachter?
+    return ...
 
 
+# 4
 def reverse_word(word: str) -> str:
-    """
-    Geef word achterstevoren (geen slicing of reversed).
-
-    >>> reverse_word('lange')
-    'egnal'
-    """
+    result = ""
+    for char in word:
+        result = ... + ...         # nieuwe letter VOORAAN zetten
+    return ...
 
 
+# 5
 def has_all(word: str, letters: str) -> bool:
-    """
-    Geef True als elke letter uit letters in word staat.
-
-    >>> has_all('appel', 'la')
-    True
-    >>> has_all('kaas', 'la')
-    False
-    """
-
-
-if __name__ == "__main__":
-    doctest.testmod()
+    for letter in ...:             # welke letters controleer je?
+        if letter not in ...:      # waar zoek je?
+            return ...             # er mist er een
+    return ...                     # niets miste
