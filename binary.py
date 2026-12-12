@@ -21,6 +21,8 @@ def invert_binary(binary: str) -> str:
     for getal in binary:
         if getal == 0:
             rna += 1
+        elif getal == 1:
+            
     
 
 if __name__ == '__main__':
