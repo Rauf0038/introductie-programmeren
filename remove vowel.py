@@ -1,3 +1,4 @@
+
 vowel = 'aeouiAEOUI'
 
 def vowelless(vowelless: str): 
