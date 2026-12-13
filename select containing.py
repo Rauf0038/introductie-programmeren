@@ -6,6 +6,6 @@ def select_containing(words: list[str], letters: str) -> list[str]:
                 contains.append(word)
             elif letters == '':
                 contains.append(word)
-    return 
+    return contains
                 
                 
