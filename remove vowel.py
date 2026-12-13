@@ -10,5 +10,6 @@ def vowelles(vowelless: str):
 
 if __name__ = '__main__':
     zin = input('Kies een zin:')
-    vowelless = def
+    vowelless = def vowelless(vowelless)
+    print(vowelless)
         
