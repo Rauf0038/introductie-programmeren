@@ -1,4 +1,5 @@
 def select_containing(words: list[str], letters: str) -> list[str]:
     
     
-    for word in 
+    for word in words:
+        for letter in 
