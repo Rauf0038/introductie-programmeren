@@ -1,6 +1,3 @@
-
-
-
 def vowelless(vowelless: str): 
     """
     Haalt de klinkers uit een zin
