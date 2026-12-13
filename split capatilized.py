@@ -10,5 +10,5 @@ def reverse_long_words(sentence: str, n: int) -> str:
     >>> reverse_long_words(('hij doet nu niks'), 8)
     ('hij doet nu niks')
     
-    >>> reverse_long_words((''), 3)
+    >>> reverse_long_words(('ik heb net gegeten'), 1)
     ('dit is een egnal zin')
