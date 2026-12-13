@@ -8,5 +8,7 @@ def reverse_long_words(sentence: str, n: int) -> str:
     ('dit is een egnal zin')
     
     >>> reverse_long_words(('hij doet nu niks'), 8)
-    ('dit is een egnal zin')
+    ('hij doet nu niks')
     
+    >>> reverse_long_words(('dit is een lange zin'), 3)
+    ('dit is een egnal zin')
