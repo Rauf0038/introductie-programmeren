@@ -1,4 +1,4 @@
-def vowelless(vowelless: str): 
+def vowelless(vowelless: str) -> str: 
     """
     Haalt de klinkers uit een zin
     
