@@ -5,7 +5,16 @@ def vowelless(vowelless: str):
     """
     Haalt de klinkers uit een zin
     
-    >>>vowelless()
+    >>>vowelless('abcdef')
+    
+    
+    
+    
+    
+    
+    
+    
+    
     vowel = 'aeouiAEOUI'
     vowelless = ''
     for char in zin:
