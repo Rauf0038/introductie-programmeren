@@ -2,19 +2,19 @@ def vowelless(zin: str) -> str:
     """
     Haalt de klinkers uit een zin
     
-    >>>vowelless('abcdef')
+    >>> vowelless('abcdef')
     'bcdf'
     
-    >>>vowelless('hijk')
+    >>> vowelless('hijk')
     'hjk'
     
-    >>>vowelless('aaaaaaaa')
+    >>> vowelless('aaaaaaaa')
     ''
     
-    >>>vowelless('fffff')
+    >>> vowelless('fffff')
     'fffff'
     
-    >>>vowelless('')
+    >>> vowelless('')
     ''
     
     """
