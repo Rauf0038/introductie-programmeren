@@ -1,2 +1,4 @@
 vowel = 'aeouiAEOUI'
-zin 
+
+for char in zin:
+    if 
