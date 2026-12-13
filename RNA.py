@@ -5,7 +5,7 @@ def check_input(dna: str) -> bool:
     """
     isdna = 'atgcATGC'
     for char in dna:
-        if 
+        if char
 
 def transcribe_dna_to_rna(dna: str) -> str:
     """
