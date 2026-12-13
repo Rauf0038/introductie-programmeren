@@ -10,4 +10,4 @@ def split_capatilized(strs: list[str]) -> list[list[str]]:
     zonderhoofdletter = []
     
     if strs == '':
-        
+        s
