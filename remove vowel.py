@@ -33,4 +33,3 @@ if __name__ == '__main__':
     zin = input('Kies een zin:')
     vowelless = vowelless(vowelless)
     print(vowelless)
-        
