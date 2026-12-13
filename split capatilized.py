@@ -11,4 +11,5 @@ def split_capatilized(strs: list[str]) -> list[list[str]]:
     
     if strs == '':
         zonderhoofdletter.append(strs)
-    
+    for word in strs:
+        if word[0]
