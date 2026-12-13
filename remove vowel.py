@@ -1,1 +1,2 @@
 vowel = 'aeouiAEOUI'
+zin 
