@@ -14,4 +14,4 @@ def split_capatilized(strs: list[str]) -> list[list[str]]:
     for word in strs:
         if word[0].isupper() and word != '':
             methoofdletter.append(word)
-            
+    return[methoofdletter,zonderhoofdletter]
