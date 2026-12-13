@@ -22,7 +22,7 @@ def vowelless(vowelless: str) -> str:
     
     
     vowel = 'aeouiAEOUI'
-    vowelless = ''
+    klinkerloos = ''
     for char in zin:
         if char not in vowel:
             vowelless = vowelless + char
