@@ -2,11 +2,11 @@ vowel = 'aeouiAEOUI'
 
 def vowelles: 
     vowelless = ''
-for char in zin:
-    if char not in vowel:
-        vowelless = vowelless + char
-        
-return vowelless
+    for char in zin:
+        if char not in vowel:
+            vowelless = vowelless + char
+            
+    return vowelless
 
 
         
