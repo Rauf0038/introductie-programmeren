@@ -4,6 +4,7 @@ def check_input(dna: str) -> bool:
     Accepteert zowel hoofd- als kleine letters.
     """
     isdna = 'atgcATGC'
+    
 
 def transcribe_dna_to_rna(dna: str) -> str:
     """
