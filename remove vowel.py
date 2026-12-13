@@ -1,4 +1,4 @@
 vowel = 'aeouiAEOUI'
 
 for char in zin:
-    if 
+    if char not in 
