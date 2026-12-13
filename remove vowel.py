@@ -8,7 +8,7 @@ def vowelles(vowelless: str):
             
     return vowelless
 
-if __name__ = '__main__':
+if __name__ == '__main__':
     zin = input('Kies een zin:')
     vowelless = def vowelless(vowelless)
     print(vowelless)
