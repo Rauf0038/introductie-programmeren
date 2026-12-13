@@ -8,5 +8,6 @@ def vowelles(vowelless: str):
             
     return vowelless
 
-if '__main__ ==
+if __name__ = '__main__':
+    zin = input()
         
