@@ -8,9 +8,11 @@ def vowelless(vowelless: str):
     >>>vowelless('abcdef')
     'bcdf'
     
+    >>>vowelless('hijk')
+    'hjk'
+    
     >>>vowelless('abcdef')
     'bcdf'
-    
     
     
     
