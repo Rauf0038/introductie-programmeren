@@ -17,6 +17,9 @@ def vowelless(vowelless: str):
     >>>vowelless('fffff')
     'fffff'
     
+    >>>vowelless('abcdef')
+    'bcdf'
+    
     
     
     
