@@ -1,1 +1,1 @@
-def select_containing(words: list[str], letters: str)
+def select_containing(words: list[str], letters: str) -> list
