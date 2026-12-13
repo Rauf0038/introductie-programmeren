@@ -1,14 +1,5 @@
 def check_input(dna: str) -> bool:
-    """
-    Controleert of de input een correcte DNA-string is.
-    Accepteert zowel hoofd- als kleine letters.
-    """
-    dna_letters = 'atgcATGC'
-    for letters in dna:
-        if letters not in dna_letters:
-            return False
-            print('This is not a valid dna string')
-    return True
+    
     
     dna_letters = 'atgcATGC'
     for letter in dna:
