@@ -21,7 +21,7 @@ def check_number(password: str) -> bool:
     """
     cijfers = [1,2,3,4,5,6,7,8,9,0]
     for char in password:
-        if 
+        if char in cijfers
         
     
     
