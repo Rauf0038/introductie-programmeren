@@ -8,5 +8,5 @@ def vowelles(vowelless: str):
             
     return vowelless
 
-if __main
+if '__main
         
