@@ -5,4 +5,4 @@ def reverse_long_words(sentence: str, n: int) -> str:
     staat als het langer is dan n letters
     
     >>> reverse_long_words('dit is een lange zin')
-    ('')
+    ('dit is een egnal zin')
