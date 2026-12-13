@@ -1,1 +1,1 @@
-vowel = ''
+vowel = 'aeouiAEOUI'
