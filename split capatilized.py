@@ -14,4 +14,4 @@ def reverse_long_words(sentence: str, n: int) -> str:
     ('ki beh ten netegeg')
     
     >>> reverse_long_words((''), 3)
-    ('dit is een egnal zin')
+    ('')
