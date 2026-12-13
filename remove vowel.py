@@ -31,5 +31,5 @@ def vowelless(vowelless: str) -> str:
 
 if __name__ == '__main__':
     zin = input('Kies een zin:')
-    vowelless = vowelless(vowelless)
-    print(vowelless)
+    klinkerloos = vowelless(vowelless)
+    print(klinkerloos)
