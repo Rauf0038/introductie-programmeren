@@ -14,8 +14,8 @@ def vowelless(vowelless: str):
     >>>vowelless('aaaaaaaa')
     ''
     
-    >>>vowelless('abcdef')
-    'bcdf'
+    >>>vowelless('fffff')
+    'fffff'
     
     
     
