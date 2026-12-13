@@ -1,6 +1,7 @@
 def check_input(dna: str) -> bool:
     
     
+    
     dna_letters = 'atgcATGC'
     for letter in dna:
         if letter not in dna_letters:
