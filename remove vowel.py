@@ -27,7 +27,7 @@ def vowelless(vowelless: str) -> str:
         if char not in vowel:
             klinkerloos = klinkerloos + char
             
-    return vowelless
+    return klinkerloos
 
 if __name__ == '__main__':
     zin = input('Kies een zin:')
