@@ -63,4 +63,4 @@ if __name__ == '__main__':
     else:
         print('This is not a valid dna string')
 
-    doctest.testmod()
+doctest.testmod()
