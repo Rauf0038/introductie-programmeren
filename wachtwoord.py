@@ -20,6 +20,8 @@ def check_number(password: str) -> bool:
     Gebruik een loop om door password te lopen.
     """
     
+    
+    
 def check_password(password: str) -> bool:
     """
     Controleer of aan alledrie de eisen is voldaan.
