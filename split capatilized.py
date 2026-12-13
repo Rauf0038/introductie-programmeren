@@ -2,7 +2,8 @@ def split_capatilized(strs: list[str]) -> list[list[str]]:
     """
     maakt 2 lijsten
     >>> split_capatilized([Amsterdam, fiets])
-    [Amsterdam],
+    [[Amsterdam],[fiets]]
+    """
     
     
     
