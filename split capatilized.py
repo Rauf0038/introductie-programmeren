@@ -1,1 +1,1 @@
-def split_capatilized(strs)
+def split_capatilized(strs: list)
