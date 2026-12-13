@@ -3,6 +3,8 @@
 
 def vowelless(vowelless: str): 
     """
+    Haalt de klinkers uit een zin
+    
     
     vowel = 'aeouiAEOUI'
     vowelless = ''
