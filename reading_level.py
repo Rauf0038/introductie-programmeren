@@ -5,7 +5,7 @@ def reading_level(s: str) -> float:
     9.75
     """
     
-    klinkers = 'aeouiAEOUI'
+    klinkers = 'aeoui'
     medeklinkers = 'qwrtypsdfghjklzxcvbnm' 
     spatie = ' '
     count_k = 0
