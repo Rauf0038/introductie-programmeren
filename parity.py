@@ -11,4 +11,6 @@ def split_by_parity(ints: list[int]) -> list[list[int]]:
     [[2,4,6,8], [1,3,5,7,99]]
     """
     
+    even = []
+    oneven = []
     
