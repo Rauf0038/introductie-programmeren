@@ -14,7 +14,8 @@ def reading_level(s: str) -> float:
             count_k += 1
         elif char in medeklinkers:
             count_m += 1
-        elif char
+        elif char in spatie:
+            count_s += 1
     return count_k
     
     count_m = 0
