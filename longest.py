@@ -18,7 +18,8 @@ def longest_run(s: str) -> int:
         else:
             huidige = 1
         
-        if huidige_reeks > langste_reeks
+        if huidige_reeks > langste_reeks:
+            
     
     
     
