@@ -2,8 +2,8 @@ def select_palindromes(strs: list[str])-> list[str]:
     """
     geef een lijst terug met de palindromes
     
-    >>> select_palindromes[('lepel', 'spoon', 'ada', 'Raar')]
-    [('lepel', 'ada']
+    >>> select_palindromes['lepel', 'spoon', 'ada', 'Raar')]
+    ['lepel', 'ada']
     
     >>> select_palindromes['spoon', 'Raar']
     ['lepel', 'ada']
