@@ -9,4 +9,4 @@ def reading_level(s: str) -> float:
     medeklinkers = 'qwrtypsdfghjklzxcvbnmQWRTYPSDFGHJKLZXCVBNM' 
     spatie = ' '
     count_k = 0
-    
+    for char in 
