@@ -8,5 +8,5 @@ def longest_run(s: str) -> int:
     if s == '':
         antwoord = 0
         
-    for letter in s.lower():
+    for char in s.lower():
         
