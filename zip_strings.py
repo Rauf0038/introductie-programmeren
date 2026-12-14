@@ -1,1 +1,1 @@
-select_palindromes
+def select_palindromes
