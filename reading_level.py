@@ -5,4 +5,4 @@ def reading_level(s: str) -> float:
     9.75
     """
     
-    
+    klinkers = 'aeoui'
