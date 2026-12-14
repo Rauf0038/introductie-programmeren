@@ -5,6 +5,14 @@ def longest_run(s: str) -> int:
     4
     """
     
+    
+    
+    
+    
+    
+    
+    
+    
     if s == '':
         antwoord = 0
         
