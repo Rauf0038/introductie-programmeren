@@ -18,7 +18,6 @@ def reading_level(s: str) -> float:
             count_m += 1
         elif char in spatie:
             count_s += 1
-    return count_k, count_m, count_s
     
     echte_aantal = count_s + 1
     
