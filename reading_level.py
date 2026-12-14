@@ -24,3 +24,15 @@ def reading_level(s: str) -> float:
     for char in s:
         if char == spatie:
             
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
