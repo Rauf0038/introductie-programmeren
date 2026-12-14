@@ -1,1 +1,3 @@
-def reading_level
+def reading_level(s: str) -> float:
+    """
+    
