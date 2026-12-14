@@ -11,9 +11,10 @@ def reading_level(s: str) -> float:
     count_k = 0
     for char in s:
         if char in klinkers:
-            count += 1
+            count_k += 1
     return count_k
     
     count_m = 0
     for char in s:
-        if char 
+        if char in medeklinkers:
+            count_m
