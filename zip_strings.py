@@ -5,11 +5,11 @@ def select_palindromes(strs: list[str])-> list[str]:
     >>> select_palindromes[('lepel', 'spoon', 'ada', 'Raar')]
     [('lepel', 'ada')]
     
-    >>> select_palindromes[('spoon', 'Raar')]
+    >>> select_palindromes['spoon', 'Raar']
     [('lepel', 'ada')]
     
-    >>> select_palindromes[('lepel', 'spoon')]
-    [('lepel')]
+    >>> select_palindromes['lepel', 'spoon']
+    ['lepel']
     
     >>> select_palindromes['']
     ['']
