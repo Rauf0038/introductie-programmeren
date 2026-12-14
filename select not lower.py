@@ -7,7 +7,7 @@ def select_not_lower(strs: list[str]) -> list[object]:
             not_lower.append(word)
         else:
             aantal_overgeslagen += 1
-    return
+    return [gekozen, aantal_overgeslagen]
     
             
             
