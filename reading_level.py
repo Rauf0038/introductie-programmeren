@@ -23,7 +23,10 @@ def reading_level(s: str) -> float:
     count_s = 0
     for char in s:
         if char == spatie:
-            
+            count_s += 1
+    return count_s
+    
+    
             
             
             
