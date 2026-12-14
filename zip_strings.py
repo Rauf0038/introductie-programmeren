@@ -26,4 +26,11 @@ def select_palindromes(strs: list[str])-> list[str]:
             palindromes.append(word)
     
     return palindromes
+    
+    
+    
+    
+    
+    
+    
             
