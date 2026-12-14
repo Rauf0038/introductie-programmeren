@@ -15,4 +15,7 @@ def split_by_parity(ints: list[int]) -> list[list[int]]:
     oneven = []
     for int in ints:
         if int % 2 == 0:
-            
+            even.append(int)
+        else:
+            oneven.append(int)
+    return[]
