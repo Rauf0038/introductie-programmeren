@@ -10,6 +10,11 @@ def longest_run(s: str) -> int:
     huidge_reeks = 0
     langste_reeks = 0
     huidge_letter = ''
+    langste_letter = ''
+    
+    for teken in s:
+        if teken == vorige:
+            huidige
     
     
     
