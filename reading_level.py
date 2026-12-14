@@ -19,3 +19,5 @@ def reading_level(s: str) -> float:
         if char in medeklinkers:
             count_m += 1
     return count_m
+    
+    for 
