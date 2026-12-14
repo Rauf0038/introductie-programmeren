@@ -15,7 +15,7 @@ def longest_run(s: str) -> int:
     for teken in s:
         if teken == vorige:
             huidige_reeks += 1
-            
+            huid
         else:
             huidige = 1
         
