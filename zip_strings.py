@@ -5,4 +5,5 @@ def select_palindromes(strs: list[str])-> list[str]:
         for char in word:
             omgedraaid += char
         
-        if omgedraaid = 
+        if omgedraaid = word:
+            
