@@ -12,4 +12,4 @@ def reading_level(s: str) -> float:
     for char in s:
         if char in klinkers:
             count += 1
-    
+    return count
