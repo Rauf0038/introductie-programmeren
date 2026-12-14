@@ -6,4 +6,4 @@ def reading_level(s: str) -> float:
     """
     
     klinkers = 'aeouiAEOUI'
-    medeklinkers = '' 
+    medeklinkers = 'qwrtypsdfghjklzxcvbnmQWRTYPSDFGHJKLZXCVBNM' 
