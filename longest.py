@@ -1,2 +1,4 @@
 def longest_run(s: str) -> int:
-    
+    """
+    langste streak van 1 teken
+    >>> longest_run('')
