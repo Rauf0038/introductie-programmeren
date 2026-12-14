@@ -3,6 +3,12 @@ def reading_level(s: str) -> float:
     geeft het leesniveau van een string
     >>> reading_level('Mijn naam is pim')
     9.75
+    >>> reading_level('Python')
+    24.0
+    >>> reading_level('aap')
+    -3.0
+    >>> reading_level('De kat slaapt')
+    11.0
     """
     
     klinkers = 'aeoui'
