@@ -3,6 +3,7 @@ def select_not_lower(strs: list[str]) -> list[object]:
     verdeeld in 2 dingen wel of niet volledig lower
     >>> select_not_lower['Roep', 'maar', 'HALLO']
     
+    
     gekozen = []
     aantal_overgeslagen = 0
     for word in strs:
