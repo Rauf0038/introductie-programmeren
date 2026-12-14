@@ -7,7 +7,7 @@ def longest_run(s: str) -> int:
     
     
     vorige = ''
-    huidge_reeks = 0
+    huidige_reeks = 0
     langste_reeks = 0
     huidge_letter = ''
     langste_letter = ''
