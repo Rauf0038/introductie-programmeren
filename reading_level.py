@@ -19,7 +19,7 @@ def reading_level(s: str) -> float:
         elif char in spatie:
             count_s += 1
     
-    echte_aantal = count_s + 1
+    aantal_woorden = count_s + 1
     
     leesniveau = (count_m - count_k) * echte_aantal
     return leesniveau
