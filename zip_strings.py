@@ -7,5 +7,7 @@ def select_palindromes(strs: list[str])-> list[str]:
             omgedraaid += char
         
         if omgedraaid = word:
-            palindromes.append()
+            palindromes.append(word)
+    
+    return 
             
