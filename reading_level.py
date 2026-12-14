@@ -1,3 +1,4 @@
 def reading_level(s: str) -> float:
     """
-    
+    geeft het leesniveau van een string
+    >>> reading_level('')
