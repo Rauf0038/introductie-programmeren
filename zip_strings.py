@@ -1,1 +1,3 @@
-def select_palindromes
+def select_palindromes(strs: list[str])-> list[str]:
+    
+    
