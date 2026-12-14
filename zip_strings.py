@@ -11,7 +11,7 @@ def select_palindromes(strs: list[str])-> list[str]:
     >>> select_palindromes(['lepel', 'spoon'])
     ['lepel']
     
-    >>> select_palindromes['']
+    >>> select_palindromes([''])
     ['']
     """
     
