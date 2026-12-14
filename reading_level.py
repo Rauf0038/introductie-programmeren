@@ -20,4 +20,5 @@ def reading_level(s: str) -> float:
             count_m += 1
     return count_m
     
-    for 
+    for char in s:
+        if char 
