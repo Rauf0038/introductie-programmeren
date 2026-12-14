@@ -20,13 +20,6 @@ def reading_level(s: str) -> float:
             count_s += 1
     return count_k and count_m and count_s
     
-    
-    count_s = 0
-    for char in s:
-        if char == spatie:
-            count_s += 1
-    return count_s
-    
     echte_aantal = count_s + 1
     
     leesniveau = (count_m - count_k) * echte_aantal
