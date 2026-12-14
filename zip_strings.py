@@ -22,7 +22,7 @@ def select_palindromes(strs: list[str])-> list[str]:
         for char in word:
             omgedraaid += char
         
-        if omgedraaid = word:
+        if omgedraaid == word:
             palindromes.append(word)
     
     return palindromes
