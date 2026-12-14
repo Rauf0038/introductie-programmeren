@@ -1,4 +1,6 @@
 def select_palindromes(strs: list[str])-> list[str]:
+    """
+    geef een lijst terug met de palindromes
     
     palindromes = []
     for word in strs:
