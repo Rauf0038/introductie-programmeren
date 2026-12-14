@@ -26,7 +26,8 @@ def reading_level(s: str) -> float:
             count_s += 1
     return count_s
     
-    echte
+    echte_aantal = count_s + 1
+    
             
             
             
