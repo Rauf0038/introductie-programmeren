@@ -16,7 +16,7 @@ def select_palindromes(strs: list[str])-> list[str]:
     """
     
     
-    palindromes = []
+    palindromes = ['']
     for word in strs:
         omgedraaid = '' 
         for char in word:
