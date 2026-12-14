@@ -19,7 +19,11 @@ def longest_run(s: str) -> int:
             huidige = 1
         
         if huidige_reeks > langste_reeks:
+            langste = huidige_reeks
             
+        teken = vorige
+        
+    return langste_reeks
     
     
     
