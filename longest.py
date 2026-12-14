@@ -7,7 +7,8 @@ def longest_run(s: str) -> int:
     
     
     vorige = ''
-    huidge = 
+    huidge = 0
+    langste
     
     
     
