@@ -24,7 +24,7 @@ def reading_level(s: str) -> float:
     gemiddelde_woordlengte = aantal_woorden / aantal_letters
     
     leesniveau = (count_m - count_k) * echte_aantal
-    return leesniveau
+    return leesniveau.round(2)
     
             
             
