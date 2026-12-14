@@ -23,6 +23,7 @@ def reading_level(s: str) -> float:
     echte_aantal = count_s + 1
     
     leesniveau = (count_m - count_k) * echte_aantal
+    return leesniveau
     
             
             
