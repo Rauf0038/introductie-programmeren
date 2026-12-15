@@ -17,8 +17,10 @@ def select_long(strs: list[str], n: int) -> list[object]:
     [[], 3]
     """
     
+    
+    count = 0
     meer = []
     for word in strs:
         if len(word) <= n:
-            word.append(meer)
+            count += 1
         else
