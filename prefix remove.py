@@ -15,3 +15,5 @@ def reverse_short_words(sentence: str, n: int) -> str:
             omgedraaidezin.append(word)
         else: 
             omgedraaidezin.append(word)
+            
+    return omgekeerd
