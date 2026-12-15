@@ -6,6 +6,9 @@ def alternate_case(s: str) -> str:
     ('PyThOn')
     
     >>> alternate_case('')
+    ('')
+    
+    >>> alternate_case('python')
     ('PyThOn')
     
     
