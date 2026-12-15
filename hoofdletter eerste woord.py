@@ -9,10 +9,10 @@ def alternate_case(s: str) -> str:
     ('')
     
     >>> alternate_case('brood')
-    ('BrOoD')
+    ('BrOoD'
     
     >>> alternate_case('hoofd')
-    ('HoOfD')
+    'HoOfD'
     """
     
     juiste_zin = ''
