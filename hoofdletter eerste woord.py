@@ -5,4 +5,7 @@ def alternate_case(s: str) -> str:
     >>> alternate_case('python')
     ('PyThOn')
     
+    >>> alternate_case('python')
+    ('PyThOn')
+    
     
