@@ -15,6 +15,7 @@ def alternate_case(s: str) -> str:
     ('HoOfD')
     """
     
+    juiste_zin = ''
     for i in range(len(str)):
         if i % 2 == 0:
             
