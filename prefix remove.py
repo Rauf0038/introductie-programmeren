@@ -1,6 +1,3 @@
-def remove_prefix(s: str, prefix: str) -> str:
-    """
-    """
+def reverse_short_words(sentence: str, n: int) -> str:
     
-    for i in range(len(prefix)):
-        
+    
