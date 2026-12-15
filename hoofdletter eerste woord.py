@@ -16,7 +16,7 @@ def alternate_case(s: str) -> str:
     """
     
     juiste_zin = ''
-    for i in (rang(str)):
+    for i in (range(str)):
         if i == 0:
             juiste_zin = juiste_zin + s[0].upper()
         
