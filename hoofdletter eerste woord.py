@@ -15,6 +15,6 @@ def alternate_case(s: str) -> str:
     ('HoOfD')
     """
     
-    
+    for i in range(len(str))
     
     
