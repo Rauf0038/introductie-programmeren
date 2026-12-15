@@ -5,4 +5,5 @@ def reverse_short_words(sentence: str, n: int) -> str:
         if teken == '':
             print(woord)
         else:
-            teken.append()
+            zin.append(teken)
+        
