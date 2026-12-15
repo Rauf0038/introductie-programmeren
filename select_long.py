@@ -4,7 +4,7 @@ def select_long(strs: list[str], n: int) -> list[object]:
     alleen de strings uit strs die langer zijn dan n tekens, en die telt
     hoeveelstrings zijn overgeslagen omdat ze niet langer zijn.
     
-    >>> select_long(['appel', 'kiwi', 'banaan'], n=4)
+    >>> select_long(['appel', 'kiwi', 'banaan'], 4)
     [['appel', 'banaan'], 1]
     
     >>> select_long([])
