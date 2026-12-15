@@ -12,6 +12,6 @@ def alternate_case(s: str) -> str:
     ('BrOoD')
     
     >>> alternate_case('hoofd')
-    ('PyThOn')
+    ('HoOfD')
     
     
