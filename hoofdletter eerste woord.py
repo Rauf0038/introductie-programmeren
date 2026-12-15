@@ -2,5 +2,5 @@ def alternate_case(s: str) -> str:
     """
     maakt hoofdletters afwisslend beginend bij de 1e 
     
-    alternate_case('python')
+    >>> alternate_case('python')
     
