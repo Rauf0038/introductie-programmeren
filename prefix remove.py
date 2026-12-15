@@ -10,4 +10,4 @@ def reverse_short_words(sentence: str, n: int) -> str:
     omgekeerd = []
     for word in zin:
         if len(word) > n:
-            omgekeerd = 
+            omgekeerd = teken + omgekeerd
