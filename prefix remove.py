@@ -6,7 +6,8 @@ def reverse_short_words(sentence: str, n: int) -> str:
             print(woord)
         else:
             zin.append(teken)
-        
+    
+    omgekeerd = []
     for word in zin:
         if len(word) > n:
             
