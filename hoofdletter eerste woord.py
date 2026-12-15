@@ -24,7 +24,9 @@ def alternate_case(s: str) -> str:
             juiste_zin = juiste_zin + s[i].upper()
         
         elif i % 2 == 1:
-            juiste_zin = juiste_zin + s[i]
+            juiste_zin = juiste_zin + s[i].lower()
+            
+    return
             
     
     
