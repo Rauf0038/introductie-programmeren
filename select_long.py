@@ -20,4 +20,5 @@ def select_long(strs: list[str], n: int) -> list[object]:
     meer = []
     for word in strs:
         if len(word) <= n:
-            word.append
+            word.append(meer)
+        
