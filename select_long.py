@@ -24,7 +24,9 @@ def select_long(strs: list[str], n: int) -> list[object]:
         if len(word) <= n:
             count += 1
         else:
+            word.append(meer)
             
+    return
         
         
         
