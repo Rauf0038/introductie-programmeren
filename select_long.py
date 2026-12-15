@@ -13,7 +13,7 @@ def select_long(strs: list[str], n: int) -> list[object]:
     >>> select_long(['appel', 'kiwi', 'banaan'], 0)
     [['appel', 'banaan', 'kiwi'], 0]
     
-    >>> select_long(['greep', 'fiets', 'brood'], )
+    >>> select_long(['greep', 'fiets', 'brood'], 5)
     [['appel', 'banaan'], 1]
     
     
