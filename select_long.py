@@ -5,4 +5,4 @@ def select_long(strs: list[str], n: int) -> list[object]:
     hoeveelstrings zijn overgeslagen omdat ze niet langer zijn.
     
     >>> select_long(['appel', 'kiwi', 'banaan'])
-    
+    """
