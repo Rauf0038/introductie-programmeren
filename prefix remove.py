@@ -1,1 +1,1 @@
-def remove_prefix()
+def remove_prefix(s: str)
