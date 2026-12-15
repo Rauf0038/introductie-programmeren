@@ -1,4 +1,5 @@
 def select_long(strs: list[str], n: int) -> list[object]:
     """
-    Schrijf een functie die een nieuwe lijst geeft met daarin alleen de strings uit strs die langer zijn dan n tekens, en die telt hoeveel strings zijn overgeslagen omdat ze niet langer zijn.
+    Schrijf een functie die een nieuwe lijst geeft met daarin alleen de strings uit strs die langer zijn 
+    dan n tekens, en die telt hoeveel strings zijn overgeslagen omdat ze niet langer zijn.
     
