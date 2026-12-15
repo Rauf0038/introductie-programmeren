@@ -8,7 +8,7 @@ def select_long(strs: list[str], n: int) -> list[object]:
     [['appel', 'banaan'], 1]
     
     >>> select_long([''])
-    [['appel', 'banaan'], 1]
+    [[''], 0]
     
     >>> select_long(['appel', 'kiwi', 'banaan'])
     [['appel', 'banaan'], 1]
