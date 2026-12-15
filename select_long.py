@@ -19,7 +19,7 @@ def select_long(strs: list[str], n: int) -> list[object]:
     
     
     count = 0
-    ismeer = []
+    meer = []
     for word in strs:
         if len(word) <= n:
             count += 1
