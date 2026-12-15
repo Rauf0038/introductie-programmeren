@@ -11,7 +11,7 @@ def select_long(strs: list[str], n: int) -> list[object]:
     [[], 0]
     
     >>> select_long(['appel', 'kiwi', 'banaan'], 0)
-    [['appel', 'kiwi', 'kiwi'], 0]
+    [['appel', 'kiwi', 'banaan'], 0]
     
     >>> select_long(['greep', 'fiets', 'brood'], 5)
     [[], 3]
