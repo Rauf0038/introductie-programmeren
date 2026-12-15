@@ -7,4 +7,5 @@ def reverse_short_words(sentence: str, n: int) -> str:
         else:
             zin.append(teken)
         
-    if 
+    for word in zin:
+        if 
