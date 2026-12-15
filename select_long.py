@@ -15,7 +15,6 @@ def select_long(strs: list[str], n: int) -> list[object]:
     
     >>> select_long(['greep', 'fiets', 'brood'], 5)
     [[], 3]
-    
-    
-    
     """
+    
+    
