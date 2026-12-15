@@ -13,5 +13,6 @@ def alternate_case(s: str) -> str:
     
     >>> alternate_case('hoofd')
     ('HoOfD')
+    """
     
     
