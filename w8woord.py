@@ -39,4 +39,4 @@ def check_password(password: str) -> bool:
     return False
 
 if __name__ == '__main__':
-    <Hoofdprogramma mag maar één functie aanroepen>
+    password = input('kies een wachtwoorr')
