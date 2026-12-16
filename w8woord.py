@@ -60,6 +60,15 @@ def check_number(password: str) -> bool:
 def check_password(password: str) -> bool:
     """
     Controleer of aan alledrie de eisen is voldaan.
+
+    >>> check_password('Welkom123')
+    True
+    >>> check_password('Welkom1')
+    False
+    >>> check_password('welkom123')
+    False
+    >>> check_password('')
+    False
     """
     if check_length(str) and check_letter(str) and check_number(str):
         return True
