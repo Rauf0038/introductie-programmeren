@@ -1,0 +1,46 @@
+def check_length(password: str) -> bool:
+    """
+    Controleer of het wachtwoord minstens 8 karakters bevat.
+    """
+    if len(password) >= 8:
+        return True
+    return False
+
+def check_letter(password: str) -> bool:
+    """
+    Controleer of het wachtwoord zowel een grote als een
+    kleine letter bevat.
+    Gebruik een loop om door password te lopen.
+    """
+    for char in password:
+        if char.islower():
+            if char.isupper():
+                return True
+    return False
+        
+    
+    
+def check_number(password: str) -> bool:
+    """
+    Controleer of het wachtwoord een cijfer bevat.
+    Gebruik een loop om door password te lopen.
+    """
+    for char in password:
+        if char = int:
+            return True
+    return False
+
+def check_password(password: str) -> bool:
+    """
+    Controleer of aan alledrie de eisen is voldaan.
+    """
+    if check_length(str) and check_letter(str) and check_number(str):
+        return True
+    return False
+
+if __name__ == '__main__':
+    password = input('kies een wachtwoord:')
+    if check_password is True:
+        print('je wachtwoord is goed')
+    else:
+        print('je wachtwoord voldoet niet')
