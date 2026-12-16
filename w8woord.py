@@ -43,4 +43,4 @@ if __name__ == '__main__':
     if check_password is True:
         print('je wachtwoord is goed')
     else:
-        ()
+        print('je wachtwoord voldoet niet')
