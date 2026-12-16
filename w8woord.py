@@ -26,7 +26,9 @@ def check_number(password: str) -> bool:
     Gebruik een loop om door password te lopen.
     """
     for char in password:
-        if char 
+        if char = int:
+            return True
+    return False
 
 def check_password(password: str) -> bool:
     """
