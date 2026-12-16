@@ -53,7 +53,7 @@ def check_number(password: str) -> bool:
     True
     """
     for char in password:
-        if char == int:
+        if char.isdigit():
             return True
     return False
 
