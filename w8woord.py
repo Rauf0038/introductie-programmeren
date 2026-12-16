@@ -15,7 +15,8 @@ def check_letter(password: str) -> bool:
     for char in password:
         if char.islower():
             if char.isupper():
-                
+                return True
+    return False
         
     
     
