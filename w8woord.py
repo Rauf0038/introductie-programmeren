@@ -34,7 +34,9 @@ def check_password(password: str) -> bool:
     """
     Controleer of aan alledrie de eisen is voldaan.
     """
-    if check_leng(str) and check_letter(str) and che
+    if check_length(str) and check_letter(str) and check_number(str):
+        return True
+    
 
 if __name__ == '__main__':
     <Hoofdprogramma mag maar één functie aanroepen>
