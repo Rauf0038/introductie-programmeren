@@ -70,7 +70,7 @@ def check_password(password: str) -> bool:
     >>> check_password('')
     False
     """
-    if check_length(str) and check_letter(str) and check_number(str):
+    if check_length(password) and check_letter(str) and check_number(str):
         return True
     return False
 
