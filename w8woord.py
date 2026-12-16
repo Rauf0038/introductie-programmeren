@@ -76,7 +76,7 @@ def check_password(password: str) -> bool:
 
 if __name__ == '__main__':
     password = input('kies een wachtwoord:')
-    if check_password == True:
+    if check_password:
         print('je wachtwoord is goed')
     else:
         print('je wachtwoord voldoet niet')
